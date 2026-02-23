@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add to Cart Example</title>
+</head>
+<body>
+
+    <h2>Product</h2>
+    <p>Product Name: T-Shirt</p>
+    <p>Price: $20</p>
+
+    <button onclick="addToCart()">Add to Cart</button>
+
+    <h3>Cart Items: <span id="cart-count">0</span></h3>
+
+    <script>
+        let count = 0;
+
+        function addToCart() {
+            count++;
+            document.getElementById("cart-count").innerText = count;
+            alert("Item added to cart!");
+        }
+    </script>
+
+</body>
+</html>
